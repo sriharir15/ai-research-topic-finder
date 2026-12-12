@@ -1,0 +1,110 @@
+[
+  {
+    "title": "Deep Learning for Medical Image Analysis",
+    "abstract": "Deep learning techniques for medical image analysis using CNN and transfer learning.",
+    "domain": "Healthcare",
+    "year": 2025
+  },
+  {
+    "title": "Natural Language Processing for Mental Health",
+    "abstract": "NLP techniques for mental health analysis using transformer models and sentiment analysis.",
+    "domain": "Healthcare",
+    "year": 2025
+  },
+  {
+    "title": "Generative AI for Content Creation",
+    "abstract": "Generative AI models for automated content creation including text and image generation.",
+    "domain": "Generative AI",
+    "year": 2025
+  },
+  {
+    "title": "Reinforcement Learning in Robotics",
+    "abstract": "Applications of reinforcement learning in robotics for autonomous decision making.",
+    "domain": "Robotics",
+    "year": 2024
+  },
+  {
+    "title": "Federated Learning for Privacy-Preserving AI",
+    "abstract": "Federated learning approaches for privacy preserving AI across distributed systems.",
+    "domain": "Privacy",
+    "year": 2024
+  },
+  {
+    "title": "Explainable AI for Critical Systems",
+    "abstract": "Explainable AI techniques for critical systems ensuring transparency and trust in decisions.",
+    "domain": "AI Ethics",
+    "year": 2024
+  },
+  {
+    "title": "Transfer Learning in Computer Vision",
+    "abstract": "Transfer learning applications in computer vision for efficient model training.",
+    "domain": "Computer Vision",
+    "year": 2023
+  },
+  {
+    "title": "Graph Neural Networks for Social Networks",
+    "abstract": "Graph neural network applications in social network analysis for community detection.",
+    "domain": "Social Networks",
+    "year": 2023
+  },
+  {
+    "title": "AI-powered Climate Change Prediction",
+    "abstract": "AI models for climate change prediction and environmental monitoring.",
+    "domain": "Environment",
+    "year": 2023
+  },
+  {
+    "title": "Quantum Machine Learning Algorithms",
+    "abstract": "Quantum computing applications in machine learning for enhanced computational power.",
+    "domain": "Quantum",
+    "year": 2025
+  },
+  {
+    "title": "Multimodal AI for Healthcare Diagnostics",
+    "abstract": "Multimodal AI systems combining images, text and data for healthcare diagnostics.",
+    "domain": "Healthcare",
+    "year": 2025
+  },
+  {
+    "title": "AI Bias Detection and Mitigation",
+    "abstract": "Techniques for detecting and mitigating bias in AI systems.",
+    "domain": "AI Ethics",
+    "year": 2024
+  },
+  {
+    "title": "Self-Supervised Learning in NLP",
+    "abstract": "Self supervised learning approaches for natural language processing tasks.",
+    "domain": "NLP",
+    "year": 2023
+  },
+  {
+    "title": "AI for Autonomous Vehicles",
+    "abstract": "AI applications for autonomous vehicle navigation and safety systems.",
+    "domain": "Automotive",
+    "year": 2024
+  },
+  {
+    "title": "Edge AI for IoT Devices",
+    "abstract": "Deploying AI models on edge devices for IoT applications.",
+    "domain": "IoT",
+    "year": 2023
+  },
+  {
+    "title": "Retrieval Augmented Generation for Question Answering",
+    "abstract": "Combining document retrieval with large language models to reduce hallucination in question answering.",
+    "domain": "Generative AI",
+    "year": 2025
+  },
+  {
+    "title": "Small Language Models on Edge Devices",
+    "abstract": "Compressing language models with quantization and distillation for efficient edge deployment.",
+    "domain": "IoT",
+    "year": 2025
+  },
+  {
+    "title": "Federated Learning in Hospitals",
+    "abstract": "Federated learning for privacy preserving medical diagnosis across multiple hospitals.",
+    "domain": "Healthcare",
+    "year": 2024
+  }
+]
